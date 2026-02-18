@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Eco-friendly Corporate Palette */
+  /* Primary: Deep Green/Blue (Trust, Nature, Professionalism) */
+  --primary: 166 76% 23%;
+  --primary-foreground: 166 20% 98%;
+
+  /* Secondary: Softer Blue/Green */
+  --secondary: 170 30% 94%;
+  --secondary-foreground: 166 76% 23%;
+
+  /* Accent: Clean, Fresh Green */
+  --accent: 142 69% 58%;
+  --accent-foreground: 0 0% 100%;
+
+  /* Neutrals */
+  --background: 0 0% 100%;
+  --foreground: 215 28% 17%;
+  
+  --muted: 210 20% 96%;
+  --muted-foreground: 215 20% 45%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 215 28% 17%;
+  
+  --border: 210 20% 92%;
+  --input: 210 20% 92%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --ring: 166 76% 23%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  /* Dark mode variants for potential future use */
+  --background: 215 28% 13%;
+  --foreground: 210 20% 98%;
+  
+  --primary: 166 60% 35%;
+  --primary-foreground: 210 20% 98%;
+  
+  --card: 215 28% 15%;
+  --card-foreground: 210 20% 98%;
+  
+  --border: 215 28% 20%;
+  --input: 215 28% 20%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-foreground;
+  }
+}
+
+.container-width {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
